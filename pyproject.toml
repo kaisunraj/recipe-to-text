@@ -1,0 +1,25 @@
+[project]
+name = "recipe-to-text"
+version = "0.1.0"
+description = "Convert images of recipes to json structure"
+authors = [
+    {name = "Kaisun Raj",email = "kaisun.raj@thetecsagroup.com"}
+]
+package-mode = false
+requires-python = ">=3.12"
+dependencies = [
+    "tesseract (>=0.1.3,<0.2.0)",
+    "opencv-python (>=4.13.0.90,<5.0.0.0)",
+    "pytesseract (>=0.3.13,<0.4.0)",
+    "matplotlib (>=3.10.8,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ipykernel (>=7.1.0,<8.0.0)"
+]
